@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=for-the-badge)
 
 
-A complete relational database design and MySQL implementation for a local residential real-estate office (modeled after the requirements of CSE 241 Project 3). This repository covers the full database lifecycle: conceptual Entity-Relationship (ER) modeling using Chen notation, logical relational schema mapping, database creation (DDL), realistic synthetic data population fulfilling specific edge cases (DML), and analytical business queries.
+A complete relational database design and MySQL implementation for a local residential real-estate office. This repository covers the full database lifecycle: conceptual Entity-Relationship (ER) modeling using Chen notation, logical relational schema mapping, database creation (DDL), realistic synthetic data population fulfilling specific edge cases (DML), and analytical business queries.
 
 ---
 
